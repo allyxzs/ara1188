@@ -1,0 +1,33 @@
+{
+  "intensity": 6,
+  "energy": 4,
+  "preference": "message",
+  "trusted_person": true,
+  "safe_now": true,
+  "people": [
+    {
+      "name": "Marina",
+      "closeness": 5,
+      "last_contact_days": 21,
+      "channel": "message"
+    },
+    {
+      "name": "Rafael",
+      "closeness": 4,
+      "last_contact_days": 9,
+      "channel": "call"
+    },
+    {
+      "name": "Lúcia",
+      "closeness": 3,
+      "last_contact_days": 34,
+      "channel": "visit"
+    },
+    {
+      "name": "Tomás",
+      "closeness": 2,
+      "last_contact_days": 3,
+      "channel": "message"
+    }
+  ]
+}
